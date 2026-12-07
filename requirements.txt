@@ -1,0 +1,9 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+torchvision
+pillow
+numpy
+pandas
+matplotlib
+pytest
+gradio==6.31.0
