@@ -20,15 +20,28 @@ entropy, relative entropy, mutual information). No compression library is used f
 No public URL. Hugging Face now requires a paid plan for Gradio Spaces, so the app runs locally,
 as the project guide allows.
 
-## Run locally (2 commands)
+## Run locally
 
-```
-pip install -r requirements.txt
-python app.py
-```
-Then open http://127.0.0.1:7860. Requires Python 3.10 or newer (tested on Windows 11 with Python 3.14).
-The first start takes about a minute while PyTorch and the model load. The model weights `effb0_public_best.pth`
-must be in this folder.
+1. Get the code. Either clone it:
+
+   ```
+   git clone https://github.com/brramantyo/meat-freshness-bits
+   cd meat-freshness-bits
+   ```
+
+   or click **Code → Download ZIP** on this page, unzip it, and open a terminal in that folder.
+
+2. Install the dependencies and start the app:
+
+   ```
+   pip install -r requirements.txt
+   python app.py
+   ```
+
+3. Open http://127.0.0.1:7860 in a browser.
+
+Requires Python 3.10 or newer (tested on Windows 11 with Python 3.14). Installing PyTorch takes a few
+minutes, and the first start takes about a minute while the model loads.
 
 ## Run the tests
 
